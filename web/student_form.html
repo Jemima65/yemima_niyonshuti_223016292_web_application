@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <h2 class="title">STUDENT REGISTRATION FORM</h2>
+
+    <form action="process.php" method="POST">
+
+        <table align="center">
+
+            <tr>
+                <td>FIRST NAME</td>
+                <td><input type="text" name="first_name" maxlength="30"></td>
+            </tr>
+
+            <tr>
+                <td>LAST NAME</td>
+                <td><input type="text" name="last_name" maxlength="30"></td>
+            </tr>
+
+            <tr>
+                <td>DATE OF BIRTH</td>
+                <td>
+                    <select name="day">
+                        <option>Day:</option>
+                        <script>
+                            for(let i=1;i<=31;i++) document.write(`<option>${i}</option>`);
+                        </script>
+                    </select>
+
+                    <select name="month">
+                        <option>Month:</option>
+                        <option>Jan</option><option>Feb</option><option>Mar</option>
+                        <option>Apr</option><option>May</option><option>Jun</option>
+                        <option>Jul</option><option>Aug</option><option>Sep</option>
+                        <option>Oct</option><option>Nov</option><option>Dec</option>
+                    </select>
+
+                    <select name="year">
+                        <option>Year:</option>
+                        <script>
+                            for(let i=1980;i<=2025;i++) document.write(`<option>${i}</option>`);
+                        </script>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>EMAIL ID</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td>MOBILE NUMBER</td>
+                <td><input type="text" name="mobile"></td>
+            </tr>
+
+            <tr>
+                <td>GENDER</td>
+                <td>
+                    Male <input type="radio" name="gender" value="Male">
+                    Female <input type="radio" name="gender" value="Female">
+                </td>
+            </tr>
+
+            <tr>
+                <td>ADDRESS</td>
+                <td><textarea name="address" rows="4"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>CITY</td>
+                <td><input type="text" name="city"></td>
+            </tr>
+
+            <tr>
+                <td>PIN CODE</td>
+                <td><input type="text" name="pincode"></td>
+            </tr>
+
+            <tr>
+                <td>STATE</td>
+                <td><input type="text" name="state"></td>
+            </tr>
+
+            <tr>
+                <td>COUNTRY</td>
+                <td><input type="text" name="country" value="India"></td>
+            </tr>
+
+            <tr>
+                <td>HOBBIES</td>
+                <td>
+                    Drawing <input type="checkbox" name="hobbies[]" value="Drawing">
+                    Singing <input type="checkbox" name="hobbies[]" value="Singing">
+                    Dancing <input type="checkbox" name="hobbies[]" value="Dancing">
+                    Sketching <input type="checkbox" name="hobbies[]" value="Sketching">
+                    <br>
+                    Others <input type="checkbox" name="hobbies[]" value="Others">
+                    <input type="text" name="other_hobby">
+                </td>
+            </tr>
+
+            <!-- Qualification Table -->
+            <tr>
+                <td>QUALIFICATION</td>
+                <td>
+                    <table border="1">
+                        <tr>
+                            <th>Sl.No</th>
+                            <th>Examination</th>
+                            <th>Board</th>
+                            <th>Percentage</th>
+                            <th>Year of Passing</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Class X</td>
+                            <td><input type="text" name="classx_board"></td>
+                            <td><input type="text" name="classx_percent"></td>
+                            <td><input type="text" name="classx_year"></td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Class XII</td>
+                            <td><input type="text" name="class12_board"></td>
+                            <td><input type="text" name="class12_percent"></td>
+                            <td><input type="text" name="class12_year"></td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Graduation</td>
+                            <td><input type="text" name="grad_board"></td>
+                            <td><input type="text" name="grad_percent"></td>
+                            <td><input type="text" name="grad_year"></td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Masters</td>
+                            <td><input type="text" name="masters_board"></td>
+                            <td><input type="text" name="masters_percent"></td>
+                            <td><input type="text" name="masters_year"></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>COURSES APPLIED FOR</td>
+                <td>
+                    BCA <input type="radio" name="course" value="BCA">
+                    B.Com <input type="radio" name="course" value="BCom">
+                    B.Sc <input type="radio" name="course" value="BSc">
+                    B.A <input type="radio" name="course" value="BA">
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
